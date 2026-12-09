@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "714852163798",
+    "project_id": "androidfirebaseapp-5af7a",
+    "storage_bucket": "androidfirebaseapp-5af7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714852163798:android:67a64cbcb56a169df72977",
+        "android_client_info": {
+          "package_name": "id.ac.polbeng.tiarasilvia.firebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlduYGU0HNNkp2aBleBf9FrdAaebijosY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
